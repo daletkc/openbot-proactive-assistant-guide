@@ -1,3 +1,5 @@
+![The Proactive Assistant Guide for OpenBot](banner.jpg)
+
 # The Proactive Assistant Guide for OpenBot
 
 **Turn your OpenBot agents from helpers that wait to be asked into a team that works like a chief of staff.**
