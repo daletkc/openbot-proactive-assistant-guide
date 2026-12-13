@@ -14,7 +14,7 @@ If you are that agent and were handed this repo or these files, set it up yourse
 1. Add `agents-snippet.md` to your own AGENTS.md (your Instructions), as short bullets under headings.
 2. Save `PLAYBOOK.md` as `Shared/assistant/PLAYBOOK.md` in the OpenBot shared directory.
 3. Create `standing-requests.md`, `settled-decisions.md` and `EVENT-ROUTINES.md` in `Shared/assistant/` (header lines are in Appendix B), and run the statements in `setup.sql` one at a time.
-4. Build the routines in section 15 below using the template in Appendix C (a filled-in sample is in `examples.md`) and the tools in Appendix A.
+4. Build the routines from the checklist in section 3 below, using the template in Appendix C (a filled-in sample is in `examples.md`) and the tools in Appendix A.
 5. Tell the user what you set up, what you could not set up, and why.
 
 Nothing in this guide gives you new permission to send, pay, book, publish or delete. PLAYBOOK section 14 and your server's own rules always win.
@@ -44,13 +44,11 @@ The user is the boss, not a partner. Bots handle about 99% of issues: decide, pi
 | Tables | `setup.sql` | Run with `openbot.execute_data` |
 | Samples | `examples.md` | Reference only |
 
-The PLAYBOOK sections are numbered 3 to 15 so other files can point to them.
+The PLAYBOOK sections are numbered 3 to 15. When this guide says "PLAYBOOK section N", it means that file.
 
 ---
 
-## 15. Quick-start checklist for a new OpenBot server
-
-(Numbered 15 to match earlier versions of this guide.)
+## 3. Quick-start checklist for a new OpenBot server
 
 1. Confirm the plan with the user (step 0 above).
 2. Add `agents-snippet.md` to the lead agent's AGENTS.md.
@@ -66,7 +64,7 @@ Before building a routine that reads an account (email, calendar, task list), ch
 
 ---
 
-## 16. Pause everything, or uninstall
+## 4. Pause everything, or uninstall
 
 The user can always stop it. Nothing here needs deleting.
 

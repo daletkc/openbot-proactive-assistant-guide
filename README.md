@@ -31,7 +31,7 @@ You don't need to be a programmer. Your bot does the setup and tells you what it
 
 | File | What it is |
 |---|---|
-| [proactive-assistant-guide.md](proactive-assistant-guide.md) | Start here: install steps, checklist, uninstall |
+| [proactive-assistant-guide.md](proactive-assistant-guide.md) | Start here: install steps, checklist, pause or uninstall |
 | [agents-snippet.md](agents-snippet.md) | Rules to paste into your lead bot's AGENTS.md |
 | [PLAYBOOK.md](PLAYBOOK.md) | The shared playbook your bots read before routine runs |
 | [setup.sql](setup.sql) | The shared tables |
@@ -54,7 +54,7 @@ You don't need to be a programmer. Your bot does the setup and tells you what it
 
 ## Pause or remove it
 
-Ask your bot to "pause all proactive routines." Nothing needs deleting. Details are in section 16 of the guide.
+Ask your bot to "pause all proactive routines." Nothing needs deleting. Details are in section 4 of the guide.
 
 ## Good to know
 
