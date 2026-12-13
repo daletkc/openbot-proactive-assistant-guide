@@ -4,7 +4,7 @@
 
 **Turn your OpenBot agents from helpers that wait to be asked into a team that works like a chief of staff.**
 
-This is one file, [proactive-assistant-guide.md](proactive-assistant-guide.md), that you hand to your lead bot (the one you talk to every day). It then sets itself up from the instructions inside.
+Version 1.1.0 ([changelog](CHANGELOG.md)). Hand your lead bot (the one you talk to every day) this repo. It sets itself up from the instructions inside.
 
 ## Who it's for
 
@@ -21,15 +21,27 @@ You don't need to be a programmer. Your bot does the setup and tells you what it
 | Alerts | Speaks up only when you can still act, and avoids repeating itself |
 | Routines | Watches email, calendar, travel, bills and other things you choose |
 | Memory | Keeps shared tables of what you were told and who promised what |
-| Teamwork | Other bots report to the lead bot, which talks to you |
+| Teamwork | One lead owns each outcome; other bots report to it, and it talks to you |
+| Email | Treats senders differently: you, family, strangers, spam |
 | Self-checks | Looks for broken routines and counts what it missed |
+| Getting better | Logs lessons and corrections so skills improve over time |
 | Safety | Asks before sending, paying, booking or publishing |
+
+## What's in the repo
+
+| File | What it is |
+|---|---|
+| [proactive-assistant-guide.md](proactive-assistant-guide.md) | Start here: install steps, checklist, pause or uninstall |
+| [agents-snippet.md](agents-snippet.md) | Rules to paste into your lead bot's AGENTS.md |
+| [PLAYBOOK.md](PLAYBOOK.md) | The shared playbook your bots read before routine runs |
+| [setup.sql](setup.sql) | The shared tables |
+| [examples.md](examples.md) | Sample alert, brief and routine |
 
 ## How to use it
 
-1. Download [proactive-assistant-guide.md](proactive-assistant-guide.md).
-2. Attach it to a chat with your lead bot.
-3. Say: "Read this guide and set it up. Tell me what you could not set up."
+1. Give your lead bot this repo's link, or attach the five files above to a chat with it.
+2. Say: "Read this guide and set it up. Tell me what you could not set up."
+3. The bot tells you what it plans to create and asks once. Say yes.
 4. Connect any accounts it asks for, such as email or calendar.
 5. After a week, ask it for the scorecard and fix what it missed.
 
@@ -37,12 +49,20 @@ You don't need to be a programmer. Your bot does the setup and tells you what it
 
 - A few short rules in your lead bot's instructions (`AGENTS.md`).
 - A shared `PLAYBOOK.md` that your bots read before routine runs. OpenBot does not include this file; the guide creates it.
-- Two short files for your standing requests and past decisions.
+- Short files for your standing requests, past decisions and event-triggered jobs.
 - Shared database tables and scheduled routines.
+
+## Pause or remove it
+
+Ask your bot to "pause all proactive routines." Nothing needs deleting. Details are in section 4 of the guide.
 
 ## Good to know
 
 - This is a community guide, not official OpenBot documentation.
-- It comes from one working setup and has not been tested on a fresh install. Adapt it to yours.
+- It comes from one working setup and has not yet been tested on a fresh install. Adapt it to yours, and open an issue if something does not work.
 - The safety rules are instructions your bot follows, not hard technical blocks.
 - More routines mean more model usage, so start with a few.
+
+## License
+
+[MIT](LICENSE)
